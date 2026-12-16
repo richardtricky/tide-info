@@ -1,7 +1,7 @@
-15-12-2026 (Tue): Low at 03:42 | High at 10:10 | Low at 16:12 | High at 22:29
 16-12-2026 (Wed): Low at 04:20 | High at 10:52 | Low at 16:55 | High at 23:14
 17-12-2026 (Thu): Low at 05:08 | High at 11:45 | Low at 17:48
 18-12-2026 (Fri): High at 00:10 | Low at 06:09 | High at 12:49 | Low at 18:54
 19-12-2026 (Sat): High at 01:19 | Low at 07:23 | High at 13:59 | Low at 20:07
 20-12-2026 (Sun): High at 02:33 | Low at 08:40 | High at 15:09 | Low at 21:21
 21-12-2026 (Mon): High at 03:41 | Low at 09:51 | High at 16:14 | Low at 22:28
+22-12-2026 (Tue): High at 04:42 | Low at 10:55 | High at 17:13 | Low at 23:28

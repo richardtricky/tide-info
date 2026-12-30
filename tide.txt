@@ -1,7 +1,7 @@
-29-12-2026 (Tue): Low at 04:19 | High at 10:36 | Low at 16:49 | High at 23:03
 30-12-2026 (Wed): Low at 05:00 | High at 11:23 | Low at 17:30 | High at 23:50
 31-12-2026 (Thu): Low at 05:44 | High at 12:13 | Low at 18:16
 01-01-2027 (Fri): High at 00:43 | Low at 06:38 | High at 13:11 | Low at 19:13
 02-01-2027 (Sat): High at 01:47 | Low at 07:44 | High at 14:18 | Low at 20:22
 03-01-2027 (Sun): High at 02:58 | Low at 08:58 | High at 15:27 | Low at 21:33
 04-01-2027 (Mon): High at 04:03 | Low at 10:05 | High at 16:28 | Low at 22:34
+05-01-2027 (Tue): High at 04:58 | Low at 11:00 | High at 17:20 | Low at 23:25
